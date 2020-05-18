@@ -1,3 +1,5 @@
+# Prerequisites
+
 The Rust toolchain is required and can be installed from the [official webpage](https://www.rust-lang.org/).
 RusyHermit currently requires the **nightly versions** of the toolchain.
 
